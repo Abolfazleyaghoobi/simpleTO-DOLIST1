@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta property="og:title" content="TodoList" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://s6.uupload.ir/files/previwe_hm0s.png"
+    />
+    <!-- <meta property="og:url" content="https://abolfazleyaghoobi.github.io/simpleTO-DOLIST/" /> -->
+    <meta
+      property="og:url"
+      content="https://s6.uupload.ir/files/screenshot_2025-10-27_144413_oty.png"
+    />
+    <meta
+      property="og:description"
+      content="It was a challenging project and I was able to create this todolist that is different from everyone else.🙂😁"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TodoList</title>
+    <!-- ~~ bootstrap icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <div class="headerTodo">
+        <h2>To-Do List</h2>
+        <span class="animationImage">
+          <img id="img-bland" src="./assets/icons/bell/lamp1.png" alt="" />
+        </span>
+      </div>
+      <!-- <div class="inputSreach">
+        <input placeholder="Sreach" type="search" name="" id="" />
+      </div> -->
+      <div class="status">
+        <button id="activeTask" class="statusBTN active">Active</button>
+        <button id="campletedTask" class="statusBTN campleted">
+          Campleted
+        </button>
+      </div>
+      <div class="addTodo">
+        <div class="InputAddTodoList">
+          <input placeholder="Add a new task" type="text" />
+        </div>
+        <div class="addNewTask">
+          <span class="iconAddNewTask"> + </span>
+        </div>
+      </div>
+      <div class="containerList">
+        <ul></ul>
+      </div>
+    </section>
+    <!-- ~~ alert for blank input -->
+    <section class="alert">
+      <div class="contentALR">
+        <p class="textAlert">
+          inpute is blank, <br />please enter a task <br />for exsample: :
+        </p>
+        <div class="example">
+          <input type="text" class="inputAlert" />
+        </div>
+        <button class="close1">Close</button>
+      </div>
+    </section>
+    <!-- ~  showing active or completed -->
+    <section class="SactiveCompleted">
+      <!--@ container showin active or completed -->
+      <div class="conSAOC">
+        <h2 style="text-align: center; border-bottom: 1px solid black">
+          showing active or completed task
+        </h2>
+        <ul class="containerTask"></ul>
+        <div>
+          <!-- colose bottom active or completed -->
+          <button class="closeBTNac">Close</button>
+        </div>
+      </div>
+    </section>
+    <script src="./js/index.umd.js"></script>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
